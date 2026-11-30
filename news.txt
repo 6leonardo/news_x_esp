@@ -1,15 +1,20 @@
-Sanchez, 'mi dimetto da leader e da deputato, saro' un semplice militante'
-Meloni, sul Pnrr risultato straordinario senza perdere neanche un euro
-Trump, 'Israele non deve attaccare l'Iran prima di un nuovo governo'
-Sanchez si dimette da segretario del Partito socialista
-Incassi cinema, testa a testa tra Hunger Games e La notte delle fragole
-Garlasco, Pg Milano presenta istanza di revisione per Stasi
-Istat, l'inflazione a novembre stabile al 5,5%
-Le Pen esulta per la vittoria di Vox in Spagna, 'risultato storico'
-I Socialisti europei, 'aprendo a Vox Pp mette a rischio i valori democratici'
-Teheran contesta la presenza dei 2 italiani nella base attaccata in Kuwait
+Melania Trump presenta le sue decorazioni di Natale alla Casa Bianca
+I futures su gas risalgono a 85,76 euro
+L'Ue punta al 15% della capacita' globale di calcolo IA entro il 2030
+Ossessione di Samurai Jay e' il brano piu' ascoltato su Apple Music in Italia nel 2026
+Firmato al Mimit accordo quadro su Stm, 9,7 miliardi di investimenti in Italia
+Il Papa convoca dal 22 al 25 febbraio il suo terzo concistoro
+Borsa: Europa prosegue in rialzo con Wall Street, Milano +0,2%
+Lagarde, crescita Eurozona 2026 sopra le stime di settembre
+Nvidia in calo a Wall Street, -0,54% alla vigilia delle audizioni di Huang
+Wall Street apre in rialzo, Dj +0,50%, Nasdaq +0,78%
+Per rispondere a una domanda l'IA puo' interrogare un motore di ricerca 186 volte
+L'Ue punta al 15% della capacita' globale di calcolo dell'IA entro il 2030
+Il traffico prodotto dall'uso dell'IA sulle reti mobili e' quintuplicato in 18 mesi
+La crittografia mondiale messa a rischio dall'IA, l'allerta degli esperti
 Gli occhiali di Meta rischiano nei Paesi Bassi, decisione entro Natale
 Un drone per le consegne di Amazon si schianta su un garage negli Usa
+I consumi dei data center in Usa sono un quarto di quelli globali in Italia
 Da Torino allo spazio, la Luce d'Artista di Tony Oursler in orbita
 Apple, in un libro 50 anni di storia dalla nascita ai fallimenti
 OpenAI accusa Apple, 'rubati nostri segreti grazie ad un ex dipendente'
@@ -31,12 +36,9 @@ Anthropic cambia le regole per proteggere le chat delle aziende con l'IA
 Dalla Seo all'Aeo, come le recensioni online guidano le scelte dell'IA
 Beautiful Minds al MAxxi di Roma il festival dell'innovazione che fa bene al futuro
 Jensen Huang e' tornato alla guida di Nvidia
-Microsoft dopo i disservizi, 'dobbiamo prepararci per i prossimi mesi'
-OpenAI, calcolo matematico per misurare i rischi dell'intelligenza artificiale
-La crittografia mondiale messa a rischio dall'IA, l'allerta degli esperti
+Onde gravitazionali tra i banchi di scuola con il Gravitational Day
 Primo visitatore straniero per la stazione spaziale cinese, e' un pakistano
 Simulazione della Via Lattea da record grazie a tre supercomputer
-I consumi dei data center in Usa sono un quarto di quelli globali in Italia
 Dai ragni agli alligatori, ecco la fauna selvatica nelle case
 Alzheimer, test nello spazio mostrano alterazioni mai viste
 La Terra ripresa dalla missione Escapade in rotta verso Marte
@@ -58,9 +60,27 @@ L'IA aiuta a semplificare i complessi algoritmi dei computer quantistici
 Il cuore non invecchia in modo uniforme
 L'universo potrebbe essere due volte piu' antico del previsto
 Un cratere grande come uno stadio sul primo asteroide deviato VIDEO
-Luna, Parmitano e' a meta' addestramento per Artemis III
+Da domani procedura accelerata in 6 giorni per cambio fornitore luce
+Greenpeace, con le rinnovabili le famiglie potrebbero risparmiare 190 euro all'anno
+Lagarde: 'La crescita dell'Eurozona nel 2026 sopra le stime di settembre'
+Il petrolio e' in rialzo a New York a 84,42 dollari
+Su 'Hub4ait' la prima mappatura delle aree industriali italiane
+Eni firma decisione finale di investimento su maxiprogetto Argentina Lng
+In India Pil in crescita del 7,9% nel terzo trimestre
+Il 5 dicembre a Roma anche i Comuni Sostenibili in piazza per il clima
+Il tasso di inflazione scende in Germania, 2,6% a novembre
+Salini, 'la casa di Trevi rimane a Cesena, con Webuild grande famiglia'
+Gozzi (Federacciai): 'La siderurgia italiana sara' ferma sino al 15 gennaio'
+Ivass, raccolta assicurazioni +0,5% nel semestre, bene ramo danni, in calo il vita
+Commissione Ue, con nuovi dazi gia' crollati di oltre il 60% i piccoli pacchi
+Fitto, 'via libera alla valutazione positiva dell'ultima rata del Pnrr italiano'
+Meta si piega a Ue, 'due clic per segnalare contenuti illegali'
+Borsa: l'Europa perde slancio in vista Wall Street, Milano piatta
+Protesta olivicoltori Bari, una delegazione ricevuta dal presidente Decaro
+Ok al piano strategico 2026-29 di Arera, al centro la tutela del consumatore
 Unioncamere, 5,93 milioni entrate programmate da imprese nel 2026, +2,1%
 Ferrero con Google, nasce Nutella Ai
+Istat, l'inflazione a novembre stabile al 5,5%
 Borsa: l'Europa positiva, attesa per inflazione e Lagarde
 AI nelle imprese, adozione raddoppiata ma e' divario Nord-Sud
 A novembre inflazione ferma al +5,5%, sale la fiducia dei consumatori, cala per le imprese
@@ -68,10 +88,3 @@ Borsa: Milano in rialzo, in luce Stm e Prysmian
 Borsa: l'Europa apre in positivo, tra fiducia per l'Ia e il voto in Spagna
 Borsa: Milano apre in rialzo dello 0,78%
 Lo spread tra Btp e Bund apre stabile a 104 punti
-Il prezzo del gas apre in rialzo a 85,64 euro al megawattora
-L'oro e' in rialzo, a 3.657,16 dollari l'oncia
-Borsa: l'Asia chiude in netto rialzo, ottimismo per l'Ia
-Petrolio in rialzo, il Brent a 92,33 dollari al barile
-L'euro e' in ribasso, a 1,0913 dollari
-Petrolio: Opec+, proseguono consultazioni per definire livelli di produzione
-Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday
