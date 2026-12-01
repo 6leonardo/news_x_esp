@@ -1,3 +1,5 @@
+Media, 'Kim in treno per la Cina, prima visita di Stato dal 1982'
+La macchina da scrivere e il Nobel di Garcia Marquez diventano patrimonio culturale
 Onu, ancora stallo sulla successione a Guterres, Waltz evoca l'interim
 Monossido in un locale, un morto e feriti nel Bolognese
 Giudice Usa sospende la fucilazione del killer di Fort Hood
@@ -6,8 +8,6 @@ Appello di Netanyahu a manifestare davanti alla Knesset contro i leader arabi
 Consiglio supremo difesa,contro minacce ibride servono competenze e risorse adeguate
 CSD, allarme per operazioni in Mediterraneo, scongiurare allargamento conflitto
 Era pronto per un attentato suicida lo studente fermato a Treviri
-Bce, norma sul Superbonus aumenta l'incertezza giuridica, rischio contenziosi
-Borsa: Europa sui minimi, Madrid perde il rimbalzo e Milano frena con auto e lusso
 Anthropic ritarda il lancio del suo prossimo modello IA per migliorare la sicurezza
 Meta si piega all'Ue, 'due clic per segnalare contenuti illegali'
 Per rispondere a una domanda l'IA puo' interrogare un motore di ricerca 186 volte
@@ -66,7 +66,9 @@ L'universo potrebbe essere due volte piu' antico del previsto
 Lagarde saluta il Pe, Pil sopra le stime e incognita rialzo tassi
 Affondo della Bce sulla manovra: 'Con la stretta sulle banche rischi per l'economia'
 Selex, per il 2027 obiettivo 24,5 miliardi di ricavi, investimenti per 700 milioni
+Bce, norma sul Superbonus aumenta l'incertezza giuridica, rischio contenziosi
 Lvmh, Damien Bertrand nuovo ceo di Louis Vuitton
+Borsa: Europa sui minimi, Madrid perde il rimbalzo e Milano frena con auto e lusso
 Anthropic ritarda il lancio del prossimo modello IA per migliorare la sicurezza
 Amplifon completa l'acquisizione di Gn Hearing, nasce gruppo integrato
 I future sul gas scambiati in rialzo a 85,5 euro
@@ -86,5 +88,3 @@ Il petrolio e' in rialzo a New York a 84,42 dollari
 Su 'Hub4ait' la prima mappatura delle aree industriali italiane
 Eni firma decisione finale di investimento su maxiprogetto Argentina Lng
 In India Pil in crescita del 7,9% nel terzo trimestre
-Il 5 dicembre a Roma anche i Comuni Sostenibili in piazza per il clima
-Il tasso di inflazione scende in Germania, 2,6% a novembre
