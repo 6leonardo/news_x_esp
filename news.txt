@@ -1,13 +1,13 @@
+Borsa: Milano apre poco mossa (-0,05%)
+Media, governo Eisenkot si presentera' per la fiducia alla Knesset non prima di giovedi'
+Lo spread tra Btp e Bund apre in calo a 99 punti
+Borsa: l'Asia chiude in rosso, timori per l'intelligenza artificiale
+Il prezzo del gas apre in rialzo a 80,92 euro al megawattora
 'Usa indagano su Alice Huang, possibili violazioni da agente straniero'
 Borsa: Tokyo, apertura in rialzo (+1,04%)
 Usa, F-16 precipitato a Hormuz e' stato colpito da fuoco amico
 Eisenkot annuncia a Herzog il nuovo governo
 Bozza condono, sanabili anche le difformita' realizzate dopo la fine dei lavori
-Nuova bozza condono, stop alle demolizioni in attesa della sanatoria
-Tajani, mi auguro che Le Pen abbandoni posizioni anti-Ue se dovesse governare
-Salvini ad Atreju, 'serve una santa alleanza contro il fanatismo islamico'
-Le Pen assicura, 'incontrero' Zelensky'
-Il Volo omaggia Kimi Antonelli sulle note di 'Nessun dorma'
 Cina mette regole sui robot umanoidi, no a dipendenza emotiva e consenso per contatti
 Istat, nell'ultimo decennio in calo media tradizionali, i giovani trainano il digitale
 Ft, 'progressi OpenAI e Anthropic dietro l'allerta Nsa e big tech sulla crittografia'
@@ -42,6 +42,9 @@ La crittografia mondiale messa a rischio dall'IA, l'allerta degli esperti
 Gli occhiali di Meta rischiano nei Paesi Bassi, decisione entro Natale
 Un drone per le consegne di Amazon si schianta su un garage negli Usa
 I consumi dei data center in Usa sono un quarto di quelli globali in Italia
+Gli astronomi: 'Conseguenze catastrofiche' dalla nuova costellazione di Musk
+Il primo robot-insetto che vola in modo autonomo
+Clima, un nuovo meccanismo anticipa le migrazioni degli uccelli
 La supernova gentile che non ha distrutto la sua stella
 Un modello di IA smentisce uno dei piu' celebri problemi matematici
 Osservata per la prima volta la luce riflessa indietro nel tempo
@@ -60,9 +63,10 @@ Anthropic rilascia un algoritmo per decifrare la crittografia quantistica
 Nella piu' grande mappa della Via Lattea 2 miliardi di stelle
 Ok al progetto per i primi data center europei in orbita
 Passo avanti verso la cellula virtuale, pronta la sua impalcatura
-Alzheimer, gocce nasali a mRna frenano il declino cognitivo
-La navetta cargo Cygnus si e' agganciata alla Stazione spaziale
-Dopo 27 anni il satellite Terra della Nasa va in pensione
+In Germania ordini all'industria in calo del 3,1%
+Prezzo dell'oro in calo a 3767 dollari l'oncia
+Il prezzo del petrolio torna in rialzo, Wti sale dell'1% a 84,2 dollari
+Nuova bozza condono, stop alle demolizioni in attesa della sanatoria
 L'estate calda del 2026 spingera' i prezzi dei beni alimentari
 Bozza condono, silenzio-assenso anche con vincoli paesaggistici
 Eventi climatici estremi spingeranno prezzi alimentari nei prossimi mesi in Ue
