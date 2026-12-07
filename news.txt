@@ -1,13 +1,16 @@
-Borsa: Milano apre poco mossa (-0,05%)
-Media, governo Eisenkot si presentera' per la fiducia alla Knesset non prima di giovedi'
-Lo spread tra Btp e Bund apre in calo a 99 punti
-Borsa: l'Asia chiude in rosso, timori per l'intelligenza artificiale
-Il prezzo del gas apre in rialzo a 80,92 euro al megawattora
-'Usa indagano su Alice Huang, possibili violazioni da agente straniero'
-Borsa: Tokyo, apertura in rialzo (+1,04%)
-Usa, F-16 precipitato a Hormuz e' stato colpito da fuoco amico
-Eisenkot annuncia a Herzog il nuovo governo
-Bozza condono, sanabili anche le difformita' realizzate dopo la fine dei lavori
+Usa, morto un altro windtalker, ne rimane uno solo in vita
+Stonehenge apre alle nozze, prime cerimonie tra i megaliti nel 2027
+Zelensky, 'la Russia mai cosi' debole sul campo di battaglia da anni'
+Il Papa, 'sconcertante il disprezzo per il diritto umanitario'
+Il Papa in Croazia e Slovenia dal 15 al 17 maggio
+Cremlino, 'non sono previsti altri negoziati con Kiev entro la fine dell'anno'
+Accordo Mercedes-sindacati, piu' ore lavoro per non chiudere stabilimenti
+Stellantis, a Mirafiori da gennaio un solo turno e 330 interinali non confermati
+Mattarella, tra Gaza, Ucraina e Sudan ormai si aggrediscono i popoli
+Piogge da record in Corea del Sud, primati battuti in 37 regioni
+Ue, 'intervento immediato contro deepfake sessuali, architettura solida'
+L'Aquila Film Festival, l'IA premia 'L'anno nuovo che non arriva'
+Nsa valuta restrizioni sulle attivita' di crittografia basate sull'IA
 Cina mette regole sui robot umanoidi, no a dipendenza emotiva e consenso per contatti
 Istat, nell'ultimo decennio in calo media tradizionali, i giovani trainano il digitale
 Ft, 'progressi OpenAI e Anthropic dietro l'allerta Nsa e big tech sulla crittografia'
@@ -38,10 +41,7 @@ Per rispondere a una domanda l'IA puo' interrogare un motore di ricerca 186 volt
 L'Ue punta al 15% della capacita' globale di calcolo dell'IA entro il 2030
 Il traffico prodotto dall'uso dell'IA sulle reti mobili e' quintuplicato in 18 mesi
 La Tv resiste, ma la sfida con YouTube si gioca sugli schermi smart
-La crittografia mondiale messa a rischio dall'IA, l'allerta degli esperti
-Gli occhiali di Meta rischiano nei Paesi Bassi, decisione entro Natale
-Un drone per le consegne di Amazon si schianta su un garage negli Usa
-I consumi dei data center in Usa sono un quarto di quelli globali in Italia
+L'uomo e' la causa secondo declino piu' rapido della vita terrestre
 Gli astronomi: 'Conseguenze catastrofiche' dalla nuova costellazione di Musk
 Il primo robot-insetto che vola in modo autonomo
 Clima, un nuovo meccanismo anticipa le migrazioni degli uccelli
@@ -60,17 +60,29 @@ Energia da fusione ancora lontana, in Italia manca coordinamento
 Navi volanti impazzano online, ma non e' il miraggio Fata Morgana
 Non solo noioso, stare in coda aumenta il rischio di infezioni
 Anthropic rilascia un algoritmo per decifrare la crittografia quantistica
-Nella piu' grande mappa della Via Lattea 2 miliardi di stelle
-Ok al progetto per i primi data center europei in orbita
-Passo avanti verso la cellula virtuale, pronta la sua impalcatura
+Borsa: l'Europa in altalena in attesa di Wall Street, Milano +0,1%
+Bri, con tassi alti colpiti i mercati, ora rischi per paesi ad alto debito
+Porto Trieste ricorre al Tar contro Agenzia Dogane
+Borsa: l'Europa gira in rialzo, in calo i titoli di Stato
+Wordline Italia, in settimana black friday balzo dei pagamenti digitali, +12%
+Bce, la Ue ha campioni per competere nel tech ma completi l'Unione delle Borse
+Confindustria con Bdi e Medef, per competitivita' rivedere riforma Ets
+Addizionale comunale Irpef, Salerno davanti a Milano e Roma per incassi medi
+Ft, l'ira dei banchieri mondiali sulle big tech per i rischi dell'Ia
+Borsa: Milano in calo, pesano Nexi e Stm
+Segafredo rafforza la sua presenza nei caffe' storici di Trieste
+Borsa: l'Europa apre debole, pesa il settore tecnologico
+Borsa: Milano apre poco mossa (-0,05%)
+Lo spread tra Btp e Bund apre in calo a 99 punti
 In Germania ordini all'industria in calo del 3,1%
 Prezzo dell'oro in calo a 3767 dollari l'oncia
+Borsa: l'Asia chiude in rosso, timori per l'intelligenza artificiale
+Il prezzo del gas apre in rialzo a 80,92 euro al megawattora
 Il prezzo del petrolio torna in rialzo, Wti sale dell'1% a 84,2 dollari
+Borsa: Tokyo, apertura in rialzo (+1,04%)
+Bozza condono, sanabili anche le difformita' realizzate dopo la fine dei lavori
 Nuova bozza condono, stop alle demolizioni in attesa della sanatoria
 L'estate calda del 2026 spingera' i prezzi dei beni alimentari
 Bozza condono, silenzio-assenso anche con vincoli paesaggistici
 Eventi climatici estremi spingeranno prezzi alimentari nei prossimi mesi in Ue
 La svolta di Wall Street, sara' aperta tutta la notte
-Faro sui extra-costi per i voli, con servizi aggiuntivi prezzo biglietto fino a +406%
-Assoutenti, prezzi aerei fuori controllo, fino a 560 euro per volare a Catania
-Boom dei prezzi dei biglietti aerei per le feste, fino a 561 euro per andare a Catania
