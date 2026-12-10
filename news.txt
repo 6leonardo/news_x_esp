@@ -1,13 +1,13 @@
+Honda: Shikama nuovo presidente, sfida e' il rilancio post-elettrico
+Accordo tra Parlamento Europeo e Consiglio Ue, ok all'euro digitale
+Giappone, piano per 350.000 robot con AI entro il 2030
+Messico, Sheinbaum respinge l'ipotesi di operazioni Usa contro i cartelli
+Drone russo su centro commerciale a Chernihiv, morta una donna
 Nvidia, ricevuto mandato di comparizione su Megaspeed prima dello scandalo Huang
 Camera Usa approva stretta a trading di Borsa per legislatori e massimi funzionari
 Nvidia, Jensen Huang accetta uno stipendio annuo di 1 dollaro
 Muore a 34 anni il giorno dopo il parto, azienda sanitaria avvia verifiche
 Attacco informatico alla Asl2 di Savona, rubati dati sanitari dei pazienti
-Trump, 'Fed fa di tutto per distruggere la piu' grande economia nella storia Usa'
-Francia, e' morta una delle ultime sopravvissute della Shoah Ginette Kolinka
-Warsh, 'l'inflazione rimane elevata, garantiremo la stabilita' dei prezzi'
-Il suicidio del 14enne Paolo Mendico, indagati dirigenti e professori
-La Fed rialza i tassi dello 0,25% malgrado le pressioni di Trump
 Benanti, 'rendere obbligatorio riconoscimento dei contenuti generati dall'IA'
 Violazione della concorrenza sull'IA, autorithy Gran Bretagna indaga su Meta
 Tribunale Ue, confermato stop a pubblicita' mirata su Facebook e Instagram
@@ -53,6 +53,8 @@ Sla, ripristinate in laboratorio le connessioni fra neuroni
 L'Europa verso un sistema di trasporto per i suoi astronauti
 La Fed rialza i tassi. La furia di Trump: 'Vuole distruggere l'economia'
 Il petrolio chiude in calo a New York a 82,01 dollari
+Warsh, 'l'inflazione rimane elevata, garantiremo la stabilita' dei prezzi'
+La Fed rialza i tassi dello 0,25% malgrado le pressioni di Trump
 Natalie Harp, la 'stampante umana' fedelissima di Trump
 Da Powell a Lisa Cook e Kevin Warsh, gli attacchi di Trump alla Fed
 Trevi lascia la Borsa, Webuild al 100% del capitale
@@ -85,4 +87,3 @@ La Banca dei Territori di Intesa si rafforza, arriva nuova organizzazione
 Borsa: l'Europa positiva in attesa della Fed, Milano +0,4%
 De Rigo entra nel capitale della cinese RayNeo per gli smart glasses
 Ex Ilva, ministero dell'Ambiente diffida Acciaierie d'Italia sull'arsenico
-L'Eurocamera verso rinvio del voto in plenaria sulla revisione Ets
