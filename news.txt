@@ -1,13 +1,13 @@
-Borsa: Milano apre a +0,34% con Pirelli, Nexi, Technoprobe
-Lo spread tra Btp e Bund in avvio e' poco mosso a 101,6 punti base
-Borsa: Asia in recupero con i tecnologici, la lente dei mercati e' sul G20
-Il prezzo del gas in avvio di settimana e' in deciso calo a 72 euro
-Terremoto in Cina, si aggrava il bilancio 61 i morti
-G20: Albanese, 'serve una soluzione alla pirateria informatica'
-Esplosione in una miniera di carbone in India, due morti
-Otto stati condannano gli attacchi aerei israeliani su Gaza
-Attacco con droni in Kuwait, in azione sistemi di difesa
-Amodei, 'il rischio di estinzione dovuto all'IA e' molto inferiore al 10%'
+Spielberg, 80 anni con un western all'orizzonte
+Incassi cinema, Moretti resta in vetta con Succedera' questa notte
+Mattarella, divario insostenibile tra poveri e ricchi, ricorda 'ancien regime'
+Via libera Ue a 390 milioni di aiuti italiani per start-up e pmi innovative
+Estorsioni di stampo mafioso, misura cautelare per Carminati
+La casa di 'Up' diventa realta', 609 palloncini la alzano in volo sopra la California
+Tajani, 'pronti a una presenza militare in Libano dopo Unifil'
+Tajani, 'restringere i visti turistici ai russi si', vietarli tutti no'
+Cremlino, 'del tutto infondate accuse Gb su cyberattacco al settore energetico'
+Qualita' della vita 2026 del Sole 24 ore, prima Lecco e ultima Reggio Calabria
 Fabrizio Vidale, IA non spazzera' via i doppiatori, dalla crisi usciremo migliori
 Apulia Digital Experience, premiato Il Respiro della Calcara il doc realizzato con IA
 Frank Matano, intelligenza artificiale? Non ne ho paura, sono apocalottimista
@@ -36,6 +36,9 @@ Mattarella, nuove tecnologie portano ulteriore disumanita' nei conflitti
 Ue, 'intervento immediato contro deepfake sessuali, architettura solida'
 L'Aquila Film Festival, l'IA premia 'L'anno nuovo che non arriva'
 Nsa valuta restrizioni sulle attivita' di crittografia basate sull'IA
+E' italiana la connessione con il Cern piu' veloce al mondo
+Il razzo Super Heavy di SpaceX e' arrivato in Florida
+Spazio, l'orbita terrestre e' diventata strategica
 Riscritto l'ultimo capitolo di Homo erectus, e' vissuto piu' del previsto
 La sonda Voyager 1 torna a inviare dati verso la Terra
 Dal modello di Ia AlphaFold un composto contro l'insulino-resistenza grave
@@ -63,11 +66,23 @@ Nuove lenti per dispositivi ottici che controllano con precisione la luce
 Cervello, con l'eta' rallentano le onde che spazzano via i rifiuti
 Le cellule tumorali si aiutano a crescere a vicenda
 Scoperte le prime tre lune esterne al Sistema Solare
-Verso occhiali per la realta' aumentata alimentati dalla luce
-Una colla molecolare per difendere la fertilita'
-Fragili ma resistenti, scoperto il segreto dei gusci d'uovo
+Lodi, 'situazione preoccupante a Mirafiori, la mobilitazione continuera''
+Coface, 'colletti bianchi' i piu' esposti alla concorrenza dell'AI
+Borsa: Milano si muove debole con l'Europa, future Usa incerti
+Coldiretti, 1 italiano su 2 piu' attento alla salute a tavola durante le feste
+Mediobanca celebra in un libro gli 80 anni dalla fondazione
+Unioncamere, 353mila entrate programmate dalle imprese a dicembre
+Borsa: l'Europa avanti in cauto rialzo, sale il petrolio
+Inps, 1,66 milioni di imprese nel 2025, -0,63%, aumentano dipendenti
+In Cina crollano del 30,7% le vendite di smartphone a novembre
+Mimit, prezzi carburanti in lieve calo, benzina a 1,882
+Borsa: l'Europa apre cauta, Francoforte +0,2%
+Borsa: Milano apre a +0,34% con Pirelli, Nexi, Technoprobe
+Lo spread tra Btp e Bund in avvio e' poco mosso a 101,6 punti base
 Il prezzo dell'oro scende sui mercati, a 3,714 dollari l'oncia
 Borsa di Tokyo chiude in forte aumento (+1,94%)
+Borsa: Asia in recupero con i tecnologici, la lente dei mercati e' sul G20
+Il prezzo del gas in avvio di settimana e' in deciso calo a 72 euro
 Avvio stabile per l'euro, a 1,0783
 Il prezzo del petrolio parte in recupero, Wti +1% a 77 dollari
 Come cambia l'emendamento sul condono
@@ -75,4 +90,3 @@ Countdown per la rottamazione di multe e tasse comunali, si paga l'Imu
 >>>ANSA/ La Bce prepara un altro rialzo dei tassi e guarda al 'rebus' del 2027
 La Bce prepara un altro rialzo dei tassi e guarda al 'rebus' del 2027
 Ultima chiamata per la rottamazione di multe e Tari, si paga l'Imu
-Orsini: 'Sugli Ets bene l'Italia, il meccanismo va rivisto in profondita''
