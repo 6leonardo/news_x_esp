@@ -1,13 +1,16 @@
-Borsa: Europa parte in calo, Parigi -0,2%
-Borsa: Milano apre in calo, Ftse Mib -0,49%
-Lo spread Btp-Bund a 101,8 punti
-Borsa: Asia in calo con tecnologici e banche
-Shock in Oklahoma, donna di 70 anni colpita con il taser da un poliziotto
-Forte esplosione udita a Riad dopo un allarme aereo
-Borsa: Tokyo, apertura in ribasso (-0,61%)
-Venezuela, Rodriguez firma l'indulto per circa 1.200 persone
-Trump prevede un'estensione della tregua commerciale con la Cina
-Zelensky posta sui social l'intervento di Meloni al G20, 'Grazie'
+L'Eurocamera allenta la stretta sulle emissioni auto, piu' flessibilita'
+I futures su gas risalgono a 71,36 euro
+Borsa: Milano amplia il calo, Ftse Mib -1,13%
+Gb impone a Meta di tenere WhatsApp aperta agli agenti Ia dei rivali
+Il Parlamento Ue aggiorna i parametri Ets, 120 milioni di quote gratuite in piu'
+Via libera Eurocamera a nuove norme contro le truffe bancarie online
+Calenda, incontro Conte-Schlein farsa, alternativa va costruita dal centro
+Meloni vede il presidente dell'Uzbekistan,collaborazione su energia e minerali critici
+Disastro ferroviario di Pioltello, confermata l'assoluzione dell'ex ad Rfi
+Il Papa, pericolo IA sostituisca l'uomo, vincoli a stati e tecnoimprese
+A 'Lazio in Onda' confronto tra Rai e creator digitali su linguaggi e IA
+OpenAI lancia Skydive su ChatGpt. Altman, 'cambia il modo di usare il computer'
+Meta avrebbe valutato la scansione di 20 milioni di libri per l'addestramento dell'IA
 Cresce il mercato italiano dei droni, quasi 610 milioni nel 2026
 Un braccio-robot rivoluzionera' il lavoro degli archeologi
 Agency altra parola dell'anno legata all'IA, 'la capacita' di agire'
@@ -34,6 +37,7 @@ L'intelligenza artificiale persuade meglio degli umani, lo studio su 80 mila per
 Sinner, Sal Da Vinci, Franco Baresi: Google riavvolge il nastro del 2026
 Il presidente di Microsoft, 'IA sta sfuggendo al nostro controllo'
 Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'
+SpaceX decide il rientro di 1.000 satelliti Starlink
 Scoperta un'enigmatica struttura ai confini del Sistema Solare VIDEO
 Nature, la Via Lattea fra i fiori e specie minacciate nelle foto del 2026
 Kyon, il nuovo robot quadrupede per le emergenze (VIDEO)
@@ -63,33 +67,23 @@ L'orecchio codifica i suoni in modo piu' complesso del previsto
 Scoperto il segreto delle rughe, non solo quelle legate all'eta' VIDEO
 Due astrofili italiani scoprono un pianeta alieno
 Dall'Ue 673 milioni alla ricerca, cervelli italiani secondi, Italia sesta
-Assegnato il primo posto sulla futura stazione spaziale privata Starlab
-Nuove lenti per dispositivi ottici che controllano con precisione la luce
-Cervello, con l'eta' rallentano le onde che spazzano via i rifiuti
-Le cellule tumorali si aiutano a crescere a vicenda
-Scoperte le prime tre lune esterne al Sistema Solare
-I future sul gas a 71,1 euro
-Quota 64 in manovra con emendamento governo, al via da maggio 2027
-Prezzo dell'oro in aumento Spot scambiato a 3.695 dollari
-Euro poco mosso, scambiato a 1,0732 dollari
-Prezzo del petrolio in aumento, Wti scambiato a 77,89 dollari
-Borsa: l'Europa piatta con Wall street, scivolano Stellantis e Ferrari
-Stellantis, stop produttivi in 9 stabilimenti nordamericani nel primo trimestre 2027
-S&P alza il rating di UniCredit a 'A', due livelli sopra quello italiano
-Il gas scivola (-6%) sotto i 70 euro al Megawattora
-Lo spread tra Btp e Bund chiude calmo a 102 punti base
-Borsa: l'Europa conclude incerta, Londra -0,2%
-I futuri euro col design 'fiumi e uccelli', la Bce ha deciso
-Borsa: Milano chiude in marginale rialzo, Ftse Mib +0,04%
-Lollobrigida, 'la proteina Solein e' una follia contro cui battersi'
-Armani, attesa entro venerdi' la vendita a l'Oreal ed EssilorLuxottica
-Bce: via libera a de Cos presidente e agli altri due membri del board
-Bce, via libera a de Cos presidente e agli altri due membri del board
-Il barcavelox di Venezia resta acceso, il ministero approva il sistema
-Borsa: Milano incerta con l'Europa dopo l'avvio di Wall street
-Wall Street apre contrastata, Dj a -0,04% e Nasdaq a +0,22%
-Hansen, 'in arrivo proroga aiuti Ue contro il caro-fertilizzanti'
-Bei, Bper e Intesa finanziano con 230,5 milioni Gr Value per nuovi impianti
-Il petrolio e' in rialzo a New York, a 77,80 dollari
-Stellantis al Salone dell'Auto di Bruxelles con 71 veicoli di 11 marchi
-Germania, l'Istituto Ifo rivede al ribasso le stime di crescita, +1,1% nel 2027
+Ong, 'sale allerta smog, dopo il 2030 l'Italia rischia nuove procedure di infrazione'
+Eni, conclusa la terza fase del Piano di azionariato diffuso
+La vertenza Stellantis a Palazzo Civico a Torino, presidio davanti al Comune
+Hergo Renewables accelera sul solare, 70 milioni di euro per 9 impianti in Italia
+Esma, 'verificare sempre l'autorizzazione dell'operatore cripto'
+Esma, 'verificare sempre l'autorizzazione dell'operatore cripto' (2)
+Da cda Fondazione Armani si' al riassetto, firma domani
+Consob, solo 37% degli italiani investe in almeno un prodotto finanziario
+Stangata di Natale a tavola: bollicine e panettoni volano al +16,6% sul 2025
+Euronext si allarga con 58 nuove quotazioni da gennaio in Europa
+Inps, 27,2 milioni lavoratori nel 2025, +0,8%
+Inps, al via dal 2027 nuovo sistema valutazione disabilita'
+Intesa riconosciuta da The Banker come banca dell'anno in Europa per transazioni
+Inapp, piu' donne occupate, ma il gap con gli uomini oltre i 17 punti
+Bankitalia, a ottobre il debito pubblico sale di 41,2 miliardi a 3.252,8
+La giapponese Dynamic Map Platform realizza le mappe di Brescia per la guida autonoma
+Eurispes, 'finanza islamica in forte crescita, Italia rischia di restare esclusa'
+Consumi ancora deboli in Cina, vendite al dettaglio crescono dello 0,5% a novembre
+Borsa: Europa in calo, tiene Londra (-0,08%)
+Un italiano su due si sente sempre piu' esposto alle frodi finanziarie
