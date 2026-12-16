@@ -1,3 +1,5 @@
+Il gas parte debole a 71,2 euro al Megawattora
+Lo spread tra Btp e Bund apre stabile a 101 punti base
 Tsmc costruira' in Texas un maxi impianto per i microchip da 22,6 miliardi
 Nyt, 'Jensen Huang ha avuto relazioni con piu' donne straniere'
 Borsa: Tokyo, apertura in ribasso (-1,35%)
@@ -6,8 +8,6 @@ Calcio, concluso il passaggio del Cagliari alla cordata americana
 Haiti, tre soldati salvadoregni uccisi negli scontri con le gang
 Il governo Lula spiega perche' non riconosce la dichiarazione finale del G20
 Trump, 'Putin vuole un accordo, Zelensky no perche' l'Europa gli da' soldi'
-Trump, 'se Zelensky vuole dimettersi, lasciamolo fare'
-Trump, 'miei legami con Putin positivi, mi rispetta. Zelensky aggressivo'
 Nasce il consorzio europeo di piattaforme social, 'competere contro le Big tech'
 Apple rinvia il lancio di due funzioni basate sull'IA che ascoltavano conversazioni
 Sam Altman propone ai leader del G20 un'agenzia Usa e una globale per l'IA
@@ -38,6 +38,9 @@ Spotify taglia 400 posti di lavoro, non esclude altre riduzioni nel 2027
 Anthropic, filtri a Claude per impedire che raggiri la crittografia
 L'intelligenza artificiale persuade meglio degli umani, lo studio su 80 mila persone
 Sinner, Sal Da Vinci, Franco Baresi: Google riavvolge il nastro del 2026
+Trovata la chiave per proteggere il cuore dalla chemioterapia
+Il riscaldamento globale sta modificando la formazione delle nuvole
+L'Europa dello spazio approva a risoluzione per l'autonomia
 SpaceX decide il rientro di 1.000 satelliti Starlink
 Scoperta un'enigmatica struttura ai confini del Sistema Solare VIDEO
 Nature, la Via Lattea fra i fiori e specie minacciate nelle foto del 2026
@@ -66,8 +69,10 @@ Nel mondo boom di brevetti sulla IA per la medicina
 BepiColombo, le due sonde separate in orbita attorno a Mercurio
 L'orecchio codifica i suoni in modo piu' complesso del previsto
 Scoperto il segreto delle rughe, non solo quelle legate all'eta' VIDEO
-Due astrofili italiani scoprono un pianeta alieno
-Dall'Ue 673 milioni alla ricerca, cervelli italiani secondi, Italia sesta
+Gli azionisti di controllo di Inwit lanceranno Opa per delisting
+Stm amplia ulteriormente l'intesa strategica con Amazon Web Services
+Prezzo petrolio in calo, Spot scambiato a 3.683 dollari
+Prezzo petrolio in rialzo, Wti scambiato a 76,50 dollari
 Nvidia dimezza la capitalizzazione dai massimi storici e brucia 2.900 miliardi
 Emendamento governo cancella l'aumento dell'Ires per banche e assicurazioni
 Emendamento governo, prorogato iperammortamento, per investimenti fino a giugno 2029
@@ -84,7 +89,3 @@ Ok Ue ai sistemi di guida assistita di Tesla, il titolo brilla a Wall Street
 Borsa: Milano debole (-1%) con l'Europa dopo l'avvio di Wall street
 Bpm rafforza i presidi suoi conflitti di interesse, con l'Agricole tratta Castagna
 Confetra, la congestione del traffico costa all'Italia 2,83 miliardi l'anno
-Poste, salite a 4600 le colonnine di ricarica in 2500 comuni
-Italgas collega un nuovo impianto a biometano a Porto Tolle
-Arriva il Circular Economy Act, incentivi al riciclo e stretta sui rifiuti
-Il primo Italo per la Repubblica Ceca lascia la Alstom di Savigliano
