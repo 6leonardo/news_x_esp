@@ -1,13 +1,15 @@
-Senato tedesco crea commissione per valutare messa al bando Afd
-Manovra, salta la stretta sugli acquisti di intelligenza artificiale della Pa
-Bozza decreto Milleproroghe, 17 articoli dal Pnrr alla carta d'identita' cartacea
-Avs, la nostra proposta non supera lo stallo nel campo largo, ma avanti per l'unita'
-A Natale e Capodanno 19 milioni di italiani in viaggio, giro d'affari di 16 miliardi
-Warner Music Italy acquisisce licenza distribuzione del catalogo fisico di Celentano
-A Natale prenotazioni in agenzia a -3,6% ma 1,2 milioni italiani in viaggio all'estero
-Fonti Pd-M5s, 'contatti continui Schlein-Conte per giungere a una sintesi'
-++ Ripartono le vendite in Borsa su Stellantis (-5%), timori sui flussi di cassa ++
-Ricchezza segue il Cap, nei quartieri ricchi 2,2% popolazione ma 18% del reddito
+Spiegel, Siegmund abroga 'fedelta' a Costituzione' per pubblico impiego
+Schlein, davanti ai morti di Lampedusa stop alla propaganda che alimenta paura e odio
+++ Assistenti sociali, 'bimbi del bosco regediscono dopo le visite ai genitori' ++
+Regioni Nord, 'ricorso a Consulta contro articolo su idroelettrico in manovra'
+Zelensky, 'tregua a Natale buona opportunita' per cessate il fuoco permanente'
+Elettricita' Futura, 'in manovra sull'idroelettrico grave ferita al libero mercato'
+Eisenkot, 'fino al disarmo di Hamas, l'Idf rimarra' con forze ingenti dentro Gaza'
+P.Chigi, la tragedia di Lampedusa conferma che i trafficanti di uomini vanno fermati
+Meloni, cordoglio per le vittime del tragico naufragio a Lampedusa
+Aggredita dal pitbull di famiglia, 52enne muore a Latina
+Clark Gable rivive con l'IA per una miniserie, 'mio padre sarebbe onorato'
+Gadget e videogame sotto l'albero, ma seguendo l'IA si rischia l'omologazione
 Google ritira l'obbligo dell'IA nelle scuole, 'impatto positivo su apprendimento'
 Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio
 Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin
@@ -19,7 +21,7 @@ Wikipedia, il boom dell'IA ha triplicato i costi dell'enciclopedia del web
 Satispay, da app a piattaforma finanziaria chiude il 2026 con 7 milioni utenti
 Google aggiorna Android 17 con una funzione che protegge i dati usati dall'IA
 Pirateria musicale, nel 2026 Agcom ha disposto blocco di 67 siti di 'stream ripping'
-Nasce il consorzio europeo di piattaforme social, 'competere contro le Big tech'
+Nasce il consorzio europeo delle piattaforme social, 'competere contro le Big tech'
 Apple rinvia il lancio di due funzioni basate sull'IA che ascoltavano conversazioni
 Sam Altman propone ai leader del G20 un'agenzia Usa e una globale per l'IA
 A 'Lazio in Onda' confronto tra Rai e creator digitali su linguaggi e IA
@@ -31,8 +33,13 @@ Agency altra parola dell'anno legata all'IA, 'la capacita' di agire'
 Amodei, 'il rischio di estinzione dovuto all'IA e' molto inferiore al 10%'
 Sentenze scritte con l'IA, il Csm censura una giudice di Torino
 Frank Matano, intelligenza artificiale? Non ne ho paura, sono apocalottimista
-Anthropic, l'IA potrebbe superare le capacita' umane entro il 2028
-Ad Atreju allarme di Arianna Meloni sull'IA: "L'etica superi l'ossessione della velocita'"
+Il telescopio Webb scopre alcune delle stelle piu' antiche del cosmo
+Scoperto da un astrofilo un pianeta delle dimensioni della Terra
+Dai computer quantistici un aiuto per pianificare missioni spaziali
+Come cuffie cancella-rumore, un gas pesante blocca uno leggero
+Rinviato il lancio del nuovo satellite meteo europeo
+Ok alla base lunare e Iss attiva fino al 2032, via libera dalla Camera Usa
+Verso un sistema satellitare europeo per comunicazioni sicure nelle regioni polari
 L'innovazione e' guidata da reti di collaborazione tra inventori e aziende
 Il meccanismo per ripristinare i movimenti dopo una lesione spinale
 Nel 2027 il budget dell'Agenzia spaziale europea a 7,9 miliardi
@@ -59,30 +66,21 @@ Il razzo Super Heavy di SpaceX e' arrivato in Florida
 Spazio, l'orbita terrestre e' diventata strategica
 Riscritto l'ultimo capitolo dell'Homo erectus, e' vissuto piu' del previsto
 La sonda Voyager 1 torna a inviare dati verso la Terra
+La fiducia dei consumatori Usa sale a 56,4, sopra le attese
+Alkeemia punta sulla grafite, il ministro Urso visita lo stabilimento
+Borsa: Milano (+0,6%) tiene con l'Europa dopo l'avvio di Wall street
+Wall Street apre contrastata, Dj +0,44%, Nasdaq -0,10%
+Il petrolio poco mosso a New York a 81,50 dollari
+Unem, a novembre rimbalzo consumi petroliferi, +10% il jet fuel
+Un polo per la nautica nell'ex arsenale militare di La Maddalena
+A Fincantieri contratto da 1,2 miliardi per 4 navi della Us Navy
 Abi Liguria e Autorita' portuale a confronto su opere e scenari finanziari
+Bozza decreto Milleproroghe, 17 articoli dal Pnrr alla carta d'identita' cartacea
 Borsa: l'Europa sale con energia e banche, Milano +0,3%
+A Natale e Capodanno 19 milioni di italiani in viaggio, giro d'affari di 16 miliardi
+A Natale prenotazioni in agenzia a -3,6% ma 1,2 milioni italiani in viaggio all'estero
 Mimit, prezzi carburanti in calo, benzina a 1,871 euro
 Acea Energia diventa Plenitude dal primo gennaio 2027, nessun impatto sui clienti
 Ripartono le vendite in Borsa su Stellantis (-5%), timori sui flussi di cassa
+Ricchezza segue il Cap, nei quartieri ricchi 2,2% popolazione ma 18% del reddito
 Borsa: Milano sale con Fincantieri e i finanziari, A2A e Stellantis ko
-Istat, fatturato industria ottobre +6,7% in valore, energia +68,9% annuo
-Stellantis parte male in Borsa (-2,8%), restano timori sulla generazione di cassa
-Confcom, nel quarto trimestre Pil +0,3%, confermata crescita 1% nel 2026
-De Cos lascia come dg della Bri, gli auguri di Panetta
-Mimit, 100 milioni per valorizzare la filiera della moda e per lo sviluppo delle PMI
-Borsa: l'Europa apre poco mossa, Francoforte -0,06%
-Borsa: Milano apre in calo (-0,36%)
-Il gas sale in avvio di contrattazioni ad Amsterdam (+0,7%)
-Lo spread Btp-Bund apre poco mosso a 100 punti base
-Borsa: Asia in rialzo in scia a Wall Street, male il Bitcoin
-Euro poco mosso, scambiato a 1,0739 dollari
-Antitrust, istruttoria su Enel energia, possibili clausole vessatorie
-Da SanLorenzo un'offerta per rilevare The Italian Sea Group
-Istruttoria dell'Antitrust su Enel energia per possibili clausole vessatorie
-Prezzo dell'oro in calo, Spot scambiato a 3.672 dollari
-Prezzo petrolio in lieve calo, Wti scambiato a 81,34 dollari
-Bank of Japan alza i tassi all'1,50%, ai massimi dal 1995
-Borsa: Tokyo, apertura in rialzo (+0,93%)
-Manovra: exit tax, giovani, payback e militari, le novita'
-Rally Wall Street, Dj +2,05%, Nasdaq +3,93%
-Rixi, Fs non e' un'azienda privata, opera Terzo Valico ora slitta al 2030
