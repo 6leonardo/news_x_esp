@@ -1,13 +1,13 @@
-Eisenkot in partenza per gli Usa, 'Trump il piu' grande amico di Israele'
-Neymar rinnova il suo contratto con il Santos fino al 2027
-Vertici Ue, 'deploriamo l'adozione degli Usa del Match Act'
-Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'
-Il Congresso Usa approva i controlli per l'export di chip per l'IA
-Lanciato lo Starship di Musk
-Il Consiglio di Sicurezza dice si' a Pollard Segretaria Generale Onu ad interim
-Il governo incassa la fiducia alla Camera sulla manovra, 216 i si'
-Manovra: parere favorevole del governo all'odg della Lega sul condono
-Giorgetti, manovre di oggi come l'arte contemporanea, belle per i critici
+Borsa: Milano apre in aumento, Ftse Mib +0,62%
+Schlein, programma coalizione grande risultato politico, ora battiamo la destra
+Il gas parte in lieve rialzo (+1%) a 69 euro al Megawattora
+Lo spread tra Btp e Bund apre piatto a 101 punti base
+Axios, 'vittima attentato Teheran era capo progetto armi chimiche'
+Merz respinge la commissione di verifica del Senato per il veto su Afd
+Pechino, 'restrizioni Usa sui chip riprovevoli e oltraggiose'
+Il prezzo dell'oro e' ancora in calo, a 3.593,06 dollari l'oncia
+Petrolio in calo, Wti scende a 81,44 dollari
+L'euro e' in ribasso su dollaro e yen
 Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft
 Ricercatore di Google si dimette e lancia l'allarme su una 'Chernobyl dell'IA'
 Sam Altman si prepara alla fine del mondo in un compound di lusso
@@ -35,6 +35,9 @@ Sam Altman propone ai leader del G20 un'agenzia Usa e una globale per l'IA
 A 'Lazio in Onda' confronto tra Rai e creator digitali su linguaggi e IA
 OpenAI lancia Skydive su ChatGpt. Altman, 'cambia il modo di usare il computer'
 Meta avrebbe valutato la scansione di 20 milioni di libri per l'addestramento dell'IA
+Willard, il triceratopo lungo 8 metri che faceva paura ai T.rex
+Un astrofilo italiano scopre un'esplosione stellare distante milioni di anni luce
+Lanciato lo Starship di Musk
 Aereo in volo collegato a un atomo a terra, verso l'internet quantistica
 E' il solstizio d'inverno, il giorno piu' breve dell'anno
 BepiColombo, non e' riuscito il distacco dello scudo solare
@@ -58,10 +61,10 @@ Nel 2027 il budget dell'Agenzia spaziale europea a 7,9 miliardi
 Cuori di ratto in embrioni di topo, primo test tra specie diverse
 L'impatto dell'IA sulla matematica e' la scoperta dell'anno per Science
 Manovra, in 400 a piazza Montecitorio chiedono piu' fondi per la ricerca
-La rotazione di Venere all'origine della sua atmosfera irrespirabile
-L'albero di Natale piu' piccolo al mondo e' fatto da 39 atomi VIDEO
-E' online la piu' dettagliata mappa dei circuiti del cervello
+Orlopp (Commerzbank) fa un passo indietro con altri tre dirigenti
+Il governo incassa la fiducia alla Camera sulla manovra, 216 i si'
 Armani porta in Thailandia l'ospitalita' di lusso, un hotel e residenze a Bangkok
+Giorgetti, manovre di oggi come l'arte contemporanea, belle per i critici
 Porti: 22 assunzioni a tempo indeterminato a Trieste e Monfalcone
 Borsa: Milano torna sopra 50.000 punti spinta da Stellantis e dalla difesa
 Il prezzo del gas e' in deciso calo ad Amsterdam a 68 euro
@@ -84,4 +87,3 @@ Il gas scende ai livelli dello scorso 28 agosto al Ttf di Amsterdam
 Consob, in primo semestre crescono utili societa' quotate, dividendi a 26,8 miliardi
 Italgas allaccia ad Avetrana il 23/o impianto a biometano della rete
 Terna, a novembre consumi in crescita dell'1%
-Borsa: Milano allunga il passo (+1%) con Stellantis e Fincantieri
